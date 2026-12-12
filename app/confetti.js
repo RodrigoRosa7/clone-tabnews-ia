@@ -21,9 +21,6 @@ export default function Confetti() {
 
   if (!size) return null;
 
-  // Erro proposital do ESLint: hook chamado depois de um retorno antecipado.
-  useEffect(() => {}, []);
-
   return (
     <ReactConfetti
       width={size.width}
