@@ -2,7 +2,9 @@ import Confetti from "./confetti";
 
 const CONTENTS_URL =
   "https://www.tabnews.com.br/api/v1/contents?strategy=new&per_page=1";
-const REVALIDATE_SECONDS = 60;
+// Erro proposital do Prettier: aspas simples e espaçamento fora do padrão.
+const REVALIDATE_SECONDS    =   60;
+const   TITLE = 'Em construção';
 const FETCH_TIMEOUT_MS = 3000;
 
 async function getTotalContents() {
@@ -27,7 +29,7 @@ export default async function Page() {
       style={{ textAlign: "center", padding: 16, fontFamily: "sans-serif" }}
     >
       <Confetti />
-      <h1>Em construção</h1>
+      <h1>{TITLE}</h1>
       <p>Estou neste exato momento reconstruindo o tabnews</p>
       <p>
         {total === null
