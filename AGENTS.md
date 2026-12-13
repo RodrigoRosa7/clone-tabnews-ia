@@ -17,6 +17,7 @@ As versões estão no `package.json`.
 - `npm run dev`: servidor de desenvolvimento
 - `npm run build`: build de produção
 - `npm start`: executa o build de produção
+- `npm test`: faz o build, sobe o servidor, roda os testes com Vitest e desliga o servidor
 - `npm run lint`: verifica o código com ESLint
 - `npm run lint:fix`: corrige automaticamente o que o ESLint conseguir
 - `npm run format`: formata os arquivos com Prettier
