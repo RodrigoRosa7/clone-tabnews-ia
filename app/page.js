@@ -27,7 +27,7 @@ export default async function Page() {
       style={{ textAlign: "center", padding: 16, fontFamily: "sans-serif" }}
     >
       <Confetti />
-      <h1>Em obras</h1>
+      <h1>Em construção</h1>
       <p>Estou neste exato momento reconstruindo o tabnews</p>
       <p>
         {total === null
